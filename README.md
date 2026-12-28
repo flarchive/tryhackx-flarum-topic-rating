@@ -2,24 +2,13 @@
 
 > **Read-only archive of released versions of tryhackx/flarum-topic-rating.** Not for installation: use [Packagist](https://packagist.org/packages/tryhackx/flarum-topic-rating) or the [upstream repository](https://github.com/TryHackX/flarum-topic-rating).
 
-**11** versions archived · Latest: [`v2.7.5`](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.7.5) · License: `MIT` · Flarum: `^2.1`
+**0** versions archived · Latest: [`v2.7.6`](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.7.6) · License: `MIT` · Flarum: `^2.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `1.0.5` | 2026-04-23 | `^1.2` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v1.0.5) |
-| `2.4.11` | 2026-06-15 | `^2.0.0-rc.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.4.11) |
-| `2.5.0` | 2026-10-13 | `^2.0.0-rc.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.5.0) |
-| `2.5.1` | 2026-10-13 | `^2.0.0-rc.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.5.1) |
-| `2.6.1` | 2026-10-20 | `^2.0.2` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.6.1) |
-| `v2.7.0` | 2026-12-26 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.7.0) |
-| `v2.7.1` | 2026-12-26 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.7.1) |
-| `v2.7.2` | 2026-12-26 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.7.2) |
-| `v2.7.3` | 2026-12-27 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.7.3) |
-| `v2.7.4` | 2026-12-27 | `^2.1` | [Browse](https://github.com/flarchive/tryhackx-flarum-topic-rating/tree/archive/v2.7.4) |
-
-[View all 11 versions](https://github.com/flarchive/tryhackx-flarum-topic-rating/tags)
+| — | — | — | — |
 
 Catalog entry: [packages/tryhackx-flarum-topic-rating.json](https://github.com/flarchive/archive-index/blob/main/packages/tryhackx-flarum-topic-rating.json)
 
